@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element db_object_id="abf7494fc3003210514af5fc05013105" label="219 Member List" max_length="40" name="x_1026942_219th_co_219_member_list" type="collection">
+        <element attributes="edge_encryption_enabled=true" label="Rank" max_length="40" name="rank" type="string"/>
+        <element attributes="edge_encryption_enabled=true" label="First name" max_length="40" name="first_name" type="string"/>
+        <element attributes="edge_encryption_enabled=true" label="Last name" max_length="40" name="last_name" type="string"/>
+        <element attributes="edge_encryption_enabled=true" label="Middle Initial" max_length="40" name="middle_initial" type="string"/>
+    </element>
+</database>
